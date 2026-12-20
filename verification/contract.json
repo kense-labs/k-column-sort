@@ -1,0 +1,8 @@
+{
+  "scope": "稳定多列排序内核，基于主键与次键执行稳定插入排序(严格保持相等行原始相对顺序)，支持升/降序。",
+  "domain": "升/降序标志与 3 行键值排列(含完全相等行稳定保序检验)共 32 组排序。",
+  "mutant": [
+    "        while j > 0 && core::comes_before(k1[ord[j]], k2[ord[j]], k1[ord[j - 1]], k2[ord[j - 1]], asc) {",
+    "        while j > 0 && !core::comes_before(k1[ord[j - 1]], k2[ord[j - 1]], k1[ord[j]], k2[ord[j]], asc) {"
+  ]
+}
