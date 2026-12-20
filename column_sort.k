@@ -1,7 +1,7 @@
 namespace column_sort;
 
 import std;
-import .internal.core;
+import .internal.column_sort_core;
 
 struct SortResult {
     ok:        bool = false,
@@ -22,7 +22,7 @@ fn sort_rows(k1: const i64[:], k2: const i64[:], n: i64, asc: bool, ord: i64[:])
     for i in 0..n { ord[i] = i; }
     for i in 1..n {
         var j = i;
-        while j > 0 && core::comes_before(k1[ord[j]], k2[ord[j]], k1[ord[j - 1]], k2[ord[j - 1]], asc) {
+        while j > 0 && column_sort_core::comes_before(k1[ord[j]], k2[ord[j]], k1[ord[j - 1]], k2[ord[j - 1]], asc) {
             let tmp = ord[j];
             ord[j] = ord[j - 1];
             ord[j - 1] = tmp;
