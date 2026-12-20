@@ -1,6 +1,6 @@
 # k-column-sort
 
-K0733 · 稳定多列排序 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0733 · 稳定多列排序 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 稳定多列排序内核，基于主键与次键执行稳定插入排序(严格保持相等行原始相对顺序)，支持升/降序。
 
@@ -11,7 +11,7 @@ K0733 · 稳定多列排序 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import column_sort;`：
 
 ```sh
-k add kense-labs/k-column-sort --version "^0.1.0"
+k add kense-labs/k-column-sort --version "^0.1.1"
 k lock
 k audit
 ```
