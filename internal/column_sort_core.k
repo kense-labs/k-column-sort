@@ -2,7 +2,7 @@ namespace column_sort_core;
 
 import std;
 
-fn comes_before(a1: i64, a2: i64, b1: i64, b2: i64, asc: bool) -> bool {
+inline fn comes_before(a1: i64, a2: i64, b1: i64, b2: i64, asc: bool) -> bool {
     if a1 != b1 {
         return if asc { a1 < b1 } else { a1 > b1 };
     }
